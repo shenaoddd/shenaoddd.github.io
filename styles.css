@@ -422,6 +422,10 @@ a {
   align-content: center;
 }
 
+.cv-download-heading {
+  margin-bottom: 28px;
+}
+
 .cv-download-section h1 {
   margin: 0;
   font-family: Georgia, "Times New Roman", serif;
@@ -432,35 +436,20 @@ a {
 }
 
 .cv-download-card {
-  max-width: 680px;
-  padding: clamp(24px, 4vw, 36px);
+  max-width: 360px;
   background: var(--surface);
   border: 1px solid var(--line);
   box-shadow: var(--shadow);
 }
 
-.cv-download-card p {
-  margin: 0 0 24px;
-  color: var(--muted);
-  font-size: 1.08rem;
-}
-
-.cv-download-actions {
+.cv-open-box {
   display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-}
-
-.cv-download-button {
-  background: var(--blue);
-  border-color: var(--blue);
-  color: #ffffff;
-}
-
-.cv-open-button {
-  background: var(--surface);
-  border-color: var(--green);
+  align-items: center;
+  justify-content: center;
+  min-height: 72px;
+  padding: 18px 22px;
   color: var(--green);
+  font-weight: 800;
 }
 
 .site-footer {
