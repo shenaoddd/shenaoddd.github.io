@@ -416,6 +416,53 @@ a {
   border-color: var(--green);
 }
 
+.cv-download-section {
+  min-height: calc(100vh - 122px);
+  display: grid;
+  align-content: center;
+}
+
+.cv-download-section h1 {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(2.8rem, 7vw, 5.2rem);
+  line-height: 0.98;
+  letter-spacing: 0;
+  color: var(--blue);
+}
+
+.cv-download-card {
+  max-width: 680px;
+  padding: clamp(24px, 4vw, 36px);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+}
+
+.cv-download-card p {
+  margin: 0 0 24px;
+  color: var(--muted);
+  font-size: 1.08rem;
+}
+
+.cv-download-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.cv-download-button {
+  background: var(--blue);
+  border-color: var(--blue);
+  color: #ffffff;
+}
+
+.cv-open-button {
+  background: var(--surface);
+  border-color: var(--green);
+  color: var(--green);
+}
+
 .site-footer {
   display: flex;
   flex-wrap: wrap;
